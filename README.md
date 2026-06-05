@@ -22,6 +22,9 @@
   <h6>GET, POST, PATCH and DELETE are covered </h6>
   <h6>SSR, SSG, ISR have been implemented </h6>
   <h6>Server actions implemented </h6>
+  <h6>File based routing used</h6>
+  <h6>Dynamic segments used</h6>
+  <h6>Route grouping used</h6>
   
   <h2>Future Improvements</h2>
   <p>This was a learning project for me, had to go through class notes again and again to understand the logic, This project holds a lot of scope and will try to improve it</p>
